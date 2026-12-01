@@ -13,6 +13,7 @@ public class ATMMachine {
               Depositer d1=new Depositer(ac);
               
               d.start();
+             
               d1.start();
               
 	}

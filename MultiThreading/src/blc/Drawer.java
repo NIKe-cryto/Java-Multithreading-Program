@@ -11,7 +11,7 @@ public class Drawer extends Thread {
 	 @Override
 	 public void run()
 	 {
-		 int withdrawal[] = {1000,2000,3000};
+		 int withdrawal[] = {1000,3000,4000};
 		 for(int withdrawals:withdrawal)
 		 {
 			 account.withdraw(withdrawals);
